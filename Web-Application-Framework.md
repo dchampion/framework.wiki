@@ -7,7 +7,7 @@ This application framework is a work in progress. Please feel free to download, 
 
 # Features
 ## Long-Running Operation With Polling
-The <i>callback</i> is a well-known pattern for handling long-running operations in self-contained software systems. One component of the system issues a request to another. Some time later, on completion of the request, the component that received the request <i>calls back</i> the component that made the request to hand over the results. In the meantime the requester is free to carry on performing other tasks without putting the entire system on hold while it awaits the results of the long-running operation.
+The <i>callback</i> is a well-known pattern for handling long-running operations in self-contained software systems. One component of the system issues a request to another. Some time later, on completion of the request, the component that received the request <i>calls back</i> the component that made the request to hand over the results. In the meantime the requesting component is free to carry on performing other tasks without putting the entire system on hold while it awaits the results of the long-running operation.
 
 This pattern can work well in distributed systems, too&mdash;say in a microservices environment where little or no distinction is made between components making requests (<i>clients</i>) and those receiving and fulfilling them (<i>servers</i>).
 
