@@ -1,9 +1,9 @@
 # Summary
 The features of this web application framework are summarized at a high level in the sections that follow.
 
-For documentation on the implementation details of these features, build and inspect the Javadocs for the <i>framework</i> and its companion <i>framework-demo</i> repository (see the section <a href=https://github.com/dchampion/framework#build-the-framework-and-framework-demo-projects target="_blank"><i>Build the framework and framework-demo Projects</i></a> in the <i>framework</i> README for more information).
+For documentation on the implementation details of this framework, and/or a small web application that demonstrates its features, build and read the respective Javadocs (see the section <a href=https://github.com/dchampion/framework#build-the-framework-and-framework-demo-projects target="_blank"><i>Build the framework and framework-demo Projects</i></a> in the <i>framework</i> README to learn how to do this).
 
-This framework is a work in progress. That said, please feel free to download, build, run, debug, and/or tinker with the code in the <i>framework</i> and <i>framework-demo</i> repositories yourself. I invite you to tell me why you think it sucks. All I ask in return is that you also tell me how you would do it better.
+This application framework is a work in progress. Please feel free to download, build, run, debug, and/or tinker with the code yourself. I invite you to tell me why you think it sucks. All I ask in return is that you tell me how you would do it better.
 
 # Features
 ## Long-Running Operation With Polling
