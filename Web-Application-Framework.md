@@ -40,3 +40,5 @@ Some systems manage identity based on something you <i>have</i> (e.g. a physical
  * <a href=https://www.troyhunt.com/introducing-306-million-freely-downloadable-pwned-passwords _target="blank">Introducing 306 Million Freely Downloadable Pwned Passwords</a>
  * <a href=https://pages.nist.gov/800-63-3/sp800-63-3.html _target="blank">NIST Digital Identity Guidelines</a>
  * <a href=https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html _target="blank">OWASP password storage cheat-sheet</a>
+
+To see this implementation you can inspect its source code <a href=https://github.com/dchampion/framework/blob/master/src/main/java/com/dchampion/framework/security/PasswordUtils.java>here</a>.
