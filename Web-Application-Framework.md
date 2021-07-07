@@ -17,6 +17,8 @@ For this type of interaction we need a different approach; one that is implement
 
 This framework implements a simplified version of the <i>Long Running Operation with Polling</i> pattern <a href=http://restalk-patterns.org/long-running-operation-polling.html target="_blank">described in this blog post</a>. Some known use cases of this pattern are the <i><a href=https://docs.aws.amazon.com/amazonglacier/latest/dev/job-operations.html target="_blank">AWS Glacier REST API</a></i> and the <i><a href=https://docs.microsoft.com/en-us/azure/virtual-machines/linux/create-vm-rest-api target="_blank">Microsoft Azure REST API for Virtual Machines</a></i>.
 
+Source code for this implementation can be inspected <a href=https://github.com/dchampion/framework/blob/master/src/main/java/com/dchampion/framework/http/AsyncRequestHandler.java>here</a>.
+
 ## Identity and Access Management
 Identity and access management involves the authentication of <i>subjects</i> (typically humans, but also other systems) as a precondition of access to systems that secure sensitive digital assets like email or bank accounts. Such systems aim to ensure the subject is indeed who he/she/it claims to be prior to granting access to the assets to which they are authorized.
 
