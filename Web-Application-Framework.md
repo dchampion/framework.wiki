@@ -13,14 +13,14 @@ This pattern can work well in distributed systems, too&mdash;say in a microservi
 
 But what about the internet, where a web client (e.g. a web browser) makes a request for a long-running operation to a server several hops away on the other side of the globe? The request part is easy; the callback not so much.
 
-For this type of interaction we need a different approach; one that is implemented in this framework, and to which I refer as the <i>order-for-pickup</i> pattern (whereas the traditional callback might be referred to as <i>order-for-delivery</i> pattern).
+For this type of interaction we need a different approach; one that is implemented in this framework, and to which I refer as the <i>order-for-pickup</i> pattern (whereas the traditional callback might be referred to as the <i>order-for-delivery</i> pattern).
 
 This framework implements a simplified version of the <i>Long Running Operation with Polling</i> pattern <a href=http://restalk-patterns.org/long-running-operation-polling.html target="_blank">described in this blog post</a>. Some known use cases of this pattern are the <i><a href=https://docs.aws.amazon.com/amazonglacier/latest/dev/job-operations.html target="_blank">AWS Glacier REST API</a></i> and the <i><a href=https://docs.microsoft.com/en-us/azure/virtual-machines/linux/create-vm-rest-api target="_blank">Microsoft Azure REST API for Virtual Machines</a></i>.
 
 To see this implementation you can inspect its source code <a href=https://github.com/dchampion/framework/blob/master/src/main/java/com/dchampion/framework/http/AsyncRequestHandler.java>here</a>.
 
 ## Identity and Access Management
-Identity and access management involves the authentication of <i>subjects</i> (typically humans, but also other systems) as a precondition of access to systems that secure sensitive digital assets like email or bank accounts. Such systems aim to ensure the subject is indeed who he/she/it claims to be prior to granting access to the assets to which they are authorized.
+Identity and access management involves the authentication of <i>subjects</i> (typically humans, but also other systems) as a precondition of access to systems that secure sensitive digital assets like email or bank accounts. Such systems aim to ensure the subject is indeed who he/she/it claims to be prior to granting access to the assets to which the subject is authorized.
 
 Some systems manage identity based on something you <i>have</i> (e.g. a physical key or a dongle), and some even on something you <i>are</i> (e.g. your fingerprint, or the pattern of blood vessels in your retina). But the vast majority of systems today rely on something you <i>know</i>; specifically the combination of a unique identifier and a secret key (commonly known as <i>usernames</i> and <i>passwords</i>). This is unfortunate, because humans are notoriously bad at keeping secrets; either they are too predictable, too visible, or both, making them vulnerable to theft and misuse.
  
